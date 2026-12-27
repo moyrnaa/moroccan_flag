@@ -9,7 +9,7 @@ screen.bgcolor("red") # also t.
  
 t.hideturtle()
 t.penup()
-t.goto(-105,45)
+t.goto(-100, 32)
 t.pendown()
 
 t.pensize(8)
