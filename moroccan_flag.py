@@ -5,7 +5,7 @@ import turtle as t
 screen = t.Screen()
 screen.title("Moroccan flag")
 screen.setup(width=600, height=400)
-screen.bgcolor("red") # also t.
+screen.bgcolor("#C1272D") # also t.
  
 t.hideturtle()
 t.penup()
@@ -14,7 +14,7 @@ t.pendown()
 
 t.pensize(8)
 t.speed(0)
-t.pencolor("green")
+t.pencolor("#006233")
 
 for _ in range(5):
     t.forward(200)
